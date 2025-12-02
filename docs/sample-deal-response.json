@@ -1,0 +1,13 @@
+{
+  "results": [
+    {
+      "id": "101",
+      "properties": {
+        "dealname": "Test Deal 1",
+        "amount": "5000",
+        "dealstage": "qualified",
+        "closedate": "2025-12-01T00:00:00Z"
+      }
+    }
+  ]
+}

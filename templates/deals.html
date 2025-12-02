@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deals List</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 10px; border: 1px solid #ccc; }
+        th { background: #f57c00; color: white; }
+        tr:nth-child(even) { background: #f9f9f9; }
+        h2 { color: #f57c00; }
+    </style>
+</head>
+<body>
+
+<h2>Extracted Deals</h2>
+
+{% if deals|length == 0 %}
+<p>No deals found.</p>
+{% else %}
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Amount</th>
+        <th>Stage</th>
+    </tr>
+
+    {% for d in deals %}
+    <tr>
+        <td>{{ d.id }}</td>
+        <td>{{ d.name }}</td>
+        <td>{{ d.amount }}</td>
+        <td>{{ d.stage }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endif %}
+
+</body>
+</html>
